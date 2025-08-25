@@ -1,0 +1,18 @@
+{
+    "name": "usuario/logicade-ordenamiento-php",
+    "description": "Implementación de Algoritmos de Ordenamiento",
+    "autoload": {
+        "files": [
+            "src/BubbleSort.php",
+            "src/MergeSort.php",
+            "src/InsertionSort.php"
+        ]
+    },
+    "authors": [
+        {
+            "name": "SoporteWeb",
+            "email": "soporteweb@itcha.edu.sv"
+        }
+    ],
+    "require": {}
+}
